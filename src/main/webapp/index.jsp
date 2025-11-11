@@ -1,0 +1,9 @@
+<html>
+<body>
+<h2>This is java web app home page.</h2>
+<p>In this app, we are going to deploy things manually.</p>
+<br>
+
+<a href="about.jsp">About</a>
+</body>
+</html>
